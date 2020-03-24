@@ -1,4 +1,5 @@
 AppBrowzer is India’s best All In One App. It is an all in one online shopping app for all your daily needs and gives you instant access to all the top online shopping apps like Flipkart, Amazon, Snapdeal, Shopclues etc. You can also play games, do Easy Mobile Recharge, Postpaid mobile bill payment, Free mobile recharge, price comparisons, book cabs, movie tickets, flight, bus and train tickets, get the latest deals, offers and coupons, read the news, browse games apps and much more. AppBrowzer has its own dedicated Web Browser - Swipe Browser! It is recognized as the best all in one app for shopping and productivity with over 800k+ monthly active users and over 5 MILLION Installs on the play store! Having over 200+ instant apps on AppBrowzer, it helps you to save your time as well as your phone's space.
+![appbrowzer](https://play.google.com/store/apps/details?id=com.roidtechnologies.appbrowzer)
 
 How to use AppBrowzer?
 
